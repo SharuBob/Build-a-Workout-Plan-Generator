@@ -30,3 +30,5 @@ uv sync
 ```bash
 uv run streamlit run app.py
 ```
+
+After a plan is generated it stays on the page across reruns. You can **Regenerate** a different variation, **download** it as `.md` or `.txt`, or **swap** one exercise at a time.
